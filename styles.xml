@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App ke rang: navy status bar, khulte waqt safed flash nahi -->
+<resources>
+    <color name="navy">#FF0A1633</color>
+    <color name="dark">#FF040A1C</color>
+    <color name="red">#FFE5262F</color>
+
+    <style name="HnsTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/dark</item>
+        <item name="android:statusBarColor">@color/navy</item>
+        <item name="android:navigationBarColor">@color/dark</item>
+        <item name="android:colorPrimary">@color/navy</item>
+        <item name="android:colorPrimaryDark">@color/navy</item>
+        <item name="android:colorAccent">@color/red</item>
+    </style>
+</resources>

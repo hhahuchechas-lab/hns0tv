@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="HNS TV">
+  <defs>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e5262f"/>
+      <stop offset="0.5" stop-color="#f7941d"/>
+      <stop offset="1" stop-color="#2f6bff"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="58" fill="#0a1633"/>
+  <circle cx="60" cy="60" r="54" fill="none" stroke="url(#ring)" stroke-width="4"/>
+  <text x="60" y="62" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="34" font-weight="800" font-style="italic">
+    <tspan fill="#cbd5e1">H</tspan><tspan fill="#e5262f">N</tspan><tspan fill="#f7941d">S</tspan>
+  </text>
+  <rect x="42" y="72" width="36" height="18" rx="5" fill="#2f6bff"/>
+  <text x="60" y="86" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="14" font-weight="800" font-style="italic" fill="#fff">TV</text>
+</svg>

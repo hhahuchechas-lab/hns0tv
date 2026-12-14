@@ -1,0 +1,40 @@
+[
+  {
+    "slug": "huroof-e-sawamit-advance",
+    "id": "PLNVPh5w2yRf0",
+    "title": "Huroof e Sawamit Advance course",
+    "name": "Huroof-e-Sawamit — Advanced Course",
+    "urdu": "حروفِ صوامت — ایڈوانس کورس",
+    "level": "Advanced",
+    "emoji": "✒️",
+    "price": 2250,
+    "currency": "PKR",
+    "paid": true,
+    "visibility": "private/unlisted",
+    "lesson_count": 2,
+    "description": "Huroof-e-Sawamit ke gehre mauzuaat, advanced explanations aur traditional scholarly discussions. Beginner course ke baad agla qadam.",
+    "features": ["Advanced Huroof-e-Sawamit lessons", "Structured learning in Urdu", "Private / unlisted YouTube playlist", "Access after payment verification"],
+    "video_ids": [],
+    "available": false,
+    "notice": "YouTube reports 2 unavailable videos are hidden. The channel owner must share access for private videos; unlisted videos can be watched with their links."
+  },
+  {
+    "slug": "huroof-e-sawamit-basic",
+    "id": "PLaxrr4sbQqxkt5MwnaXhmC3XtAxwb7KId",
+    "title": "Huroof-e-Sawamit (Basic Course)",
+    "name": "Huroof-e-Sawamit — Basic Course",
+    "urdu": "حروفِ صوامت — بنیادی کورس",
+    "level": "Beginner",
+    "emoji": "📖",
+    "price": 2250,
+    "currency": "PKR",
+    "paid": true,
+    "visibility": "private/unlisted",
+    "lesson_count": 2,
+    "description": "Beginners ke liye Huroof-e-Sawamit ki pehchaan, pronunciation aur bunyadi usool — step by step, asaan Urdu mein.",
+    "features": ["Beginner-friendly, step-by-step lessons", "Recognition and pronunciation", "Practical examples and exercises", "Access after payment verification"],
+    "video_ids": [],
+    "available": false,
+    "notice": "YouTube reports 2 unavailable videos are hidden. The channel owner must share access for private videos; unlisted videos can be watched with their links."
+  }
+]

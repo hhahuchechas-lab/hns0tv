@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="ur">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>HNS TV — Islamic Knowledge & Spirituality</title>
+  <meta name="description" content="HNS TV — Islamic videos, bayanat, series, shorts. Learn with HNS TV, free.">
+  <meta name="theme-color" content="#0a1633">
+  <link rel="canonical" href="/">
+
+  <!-- WhatsApp / Facebook par share karne par yeh preview dikhta hai -->
+  <meta property="og:site_name" content="HNS TV">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="HNS TV — Islamic Knowledge & Spirituality">
+  <meta property="og:description" content="HNS TV — Islamic videos, bayanat, series, shorts. Learn with HNS TV, free.">
+  <meta property="og:image" content="/static/icons/icon-512.png">
+  <meta property="og:url" content="/">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- 📱 Mobile App (Install / Add to Home Screen) -->
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/static/icons/apple-touch-icon.png">
+  <meta name="application-name" content="HNS TV">
+  <meta name="apple-mobile-web-app-title" content="HNS TV">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+  <link rel="icon" href="https://yt3.googleusercontent.com/jjJYwqUs9ykjbD2rR6X33iL-DEdtiF8jPazhxzCxxKswXpW73QAWOX-v_7Vsq84i6tuHMpr6Lg=s240-c-k-c0x00ffffff-no-rj">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://i.ytimg.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Noto+Naskh+Arabic:wght@400;600;700&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/css/style.css">
+  <link rel="stylesheet" href="/static/css/auth.css">
+  <link rel="stylesheet" href="/static/css/paid.css">
+</head>
+<body>
+  <!-- ============================== HEADER ============================== -->
+  <header class="site-header" id="site-header">
+    <div class="container header-bar">
+      <button class="icon-btn menu-btn" id="menu-open" type="button" aria-label="Menu"><span data-icon="menu"></span></button>
+
+      <a href="/" class="logo" aria-label="HNS TV Home">
+        <img src="https://yt3.googleusercontent.com/jjJYwqUs9ykjbD2rR6X33iL-DEdtiF8jPazhxzCxxKswXpW73QAWOX-v_7Vsq84i6tuHMpr6Lg=s240-c-k-c0x00ffffff-no-rj" alt="HNS TV" class="logo-img" referrerpolicy="no-referrer">
+        <span class="logo-text"><span class="logo-h">H</span><span class="logo-n">N</span><span class="logo-s">S</span></span>
+        <span class="logo-tv">TV</span>
+      </a>
+
+      <div class="header-search">
+        <div class="search" data-search>
+          <form class="search-form" role="search">
+            <input type="search" name="q" autocomplete="off" placeholder="Search Videos, Bayan, Series… (e.g. Hizbul Bahr)" aria-label="Search videos">
+            <button type="submit" aria-label="Search"><span data-icon="search"></span></button>
+          </form>
+          <div class="search-dropdown" hidden></div>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <button class="icon-btn search-toggle" id="search-toggle" type="button" aria-label="Search"><span data-icon="search"></span></button>
+        <a href="/my-list" class="icon-btn" title="Meri List" aria-label="Meri List">
+          <span data-icon="bookmark"></span><span class="badge-count" id="saved-count" hidden>0</span>
+        </a>
+        <div class="account-area" id="account-area" aria-label="Account"></div>
+        <a href="https://www.youtube.com/@HNStvIslamic?sub_confirmation=1" target="_blank" rel="noopener" class="btn btn-red subscribe-desktop"><span data-icon="youtube"></span> Subscribe</a>
+        <a href="https://www.youtube.com/@HNStvIslamic?sub_confirmation=1" target="_blank" rel="noopener" class="icon-btn subscribe-mobile" aria-label="Subscribe"><span data-icon="youtube"></span></a>
+      </div>
+    </div>
+
+    <!-- Mobile search -->
+    <div class="mobile-search" id="mobile-search" hidden>
+      <div class="search" data-search>
+        <form class="search-form" role="search">
+          <input type="search" name="q" autocomplete="off" placeholder="Search videos, bayan, series…" aria-label="Search videos">
+          <button type="submit" aria-label="Search"><span data-icon="search"></span></button>
+        </form>
+        <div class="search-dropdown" hidden></div>
+      </div>
+    </div>
+
+    <!-- Desktop menu -->
+    <nav class="nav-strip pattern" aria-label="Main menu">
+      <div class="container nav-strip-inner">
+        <ul class="nav-links">
+          <li><a href="/" data-nav="/"><span data-icon="house"></span>Home</a></li>
+          <li><a href="/videos" data-nav="/videos"><span data-icon="film"></span>Videos</a></li>
+          <li><a href="/paid" data-nav="/paid"><span data-icon="lock"></span>Paid Videos</a></li>
+            <li><a href="/shorts" data-nav="/shorts"><span data-icon="clapperboard"></span>Shorts</a></li>
+          <li><a href="/series" data-nav="/series"><span data-icon="layers"></span>Series</a></li>
+          <li><a href="/live" data-nav="/live"><span data-icon="radio"></span>Live <span class="live-dot"></span></a></li>
+          <li><a href="/posts" data-nav="/posts"><span data-icon="newspaper"></span>Posts</a></li>
+          <li><a href="/about" data-nav="/about"><span data-icon="info"></span>About</a></li>
+          <li data-web-only><a href="/app" data-nav="/app"><span data-icon="smartphone"></span>App</a></li>
+        </ul>
+        <p class="nav-tagline" dir="rtl">اسلام اور علم کی روشنی میں آپ کا چینل</p>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ============================== MOBILE MENU ============================== -->
+  <div class="drawer" id="drawer" hidden>
+    <div class="drawer-backdrop" data-drawer-close></div>
+    <aside class="drawer-panel pattern">
+      <div class="drawer-head">
+        <a href="/" class="logo on-dark">
+          <img src="https://yt3.googleusercontent.com/jjJYwqUs9ykjbD2rR6X33iL-DEdtiF8jPazhxzCxxKswXpW73QAWOX-v_7Vsq84i6tuHMpr6Lg=s240-c-k-c0x00ffffff-no-rj" alt="HNS TV" class="logo-img" referrerpolicy="no-referrer">
+          <span class="logo-text"><span class="logo-h">H</span><span class="logo-n">N</span><span class="logo-s">S</span></span>
+          <span class="logo-tv">TV</span>
+        </a>
+        <button class="icon-btn on-dark-btn" type="button" data-drawer-close aria-label="Close menu"><span data-icon="x"></span></button>
+      </div>
+      <p class="drawer-tagline" dir="rtl">اسلام اور علم کی روشنی میں آپ کا چینل</p>
+      <div id="drawer-account" class="drawer-account"></div>
+      <ul class="drawer-links">
+        <li><a href="/" data-nav="/"><span data-icon="house"></span>Home</a></li>
+        <li><a href="/videos" data-nav="/videos"><span data-icon="film"></span>Videos</a></li>
+        <li><a href="/paid" data-nav="/paid"><span data-icon="lock"></span>Paid Videos</a></li>
+        <li><a href="/shorts" data-nav="/shorts"><span data-icon="clapperboard"></span>Shorts</a></li>
+        <li><a href="/series" data-nav="/series"><span data-icon="layers"></span>Series</a></li>
+        <li><a href="/live" data-nav="/live"><span data-icon="radio"></span>Live</a></li>
+        <li><a href="/posts" data-nav="/posts"><span data-icon="newspaper"></span>Posts</a></li>
+        <li><a href="/about" data-nav="/about"><span data-icon="info"></span>About</a></li>
+        <li><a href="/my-list" data-nav="/my-list"><span data-icon="bookmark"></span>Meri List</a></li>
+        <li data-web-only><a href="/app" data-nav="/app"><span data-icon="smartphone"></span>📱 Mobile App Install</a></li>
+        <li data-source-only><a href="/code" data-nav="/code"><span data-icon="code"></span>💻 Source Code (Copy)</a></li>
+      </ul>
+      <a href="https://www.youtube.com/@HNStvIslamic?sub_confirmation=1" target="_blank" rel="noopener" class="btn btn-red btn-lg drawer-subscribe"><span data-icon="youtube"></span> Subscribe HNS TV</a>
+    </aside>
+  </div>
+
+  <!-- ============================== PAGE (JavaScript yahan har page banata hai) ============================== -->
+  <main id="app" class="site-main">
+    <div class="loading"><div class="spinner"></div><p>HNS TV load ho raha hai…</p></div>
+    <noscript><p class="noscript">Yeh website chalane ke liye browser mein JavaScript ON karein.</p></noscript>
+  </main>
+
+  <!-- ============================== FOOTER ============================== -->
+  <footer class="site-footer pattern">
+    <div class="footer-line"></div>
+    <div class="container footer-grid">
+      <div>
+        <a href="/" class="logo on-dark">
+          <img src="https://yt3.googleusercontent.com/jjJYwqUs9ykjbD2rR6X33iL-DEdtiF8jPazhxzCxxKswXpW73QAWOX-v_7Vsq84i6tuHMpr6Lg=s240-c-k-c0x00ffffff-no-rj" alt="HNS TV" class="logo-img" referrerpolicy="no-referrer">
+          <span class="logo-text"><span class="logo-h">H</span><span class="logo-n">N</span><span class="logo-s">S</span></span>
+          <span class="logo-tv">TV</span>
+        </a>
+        <p class="footer-motto" dir="rtl">علم روشنی ہے، اور روشنی ہر دل تک پہنچنی چاہیے</p>
+        <p class="footer-text">HNS TV — Islami taleemat, Tasawwuf, Wazaif, Bayanat aur ilmi mazameen. <span id="footer-count">190</span>+ videos bilkul free, ghar baithe.</p>
+        <a href="https://www.youtube.com/@HNStvIslamic?sub_confirmation=1" target="_blank" rel="noopener" class="btn btn-red footer-subscribe"><span data-icon="youtube"></span> Subscribe on YouTube</a>
+      </div>
+      <div>
+        <h4 class="footer-title">Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="/">Home</a></li>
+          <li><a href="/videos">Videos</a></li>
+          <li><a href="/paid">Paid Videos</a></li>
+          <li><a href="/shorts">Shorts</a></li>
+          <li><a href="/series">Series</a></li>
+          <li><a href="/live">Live</a></li>
+          <li><a href="/posts">Posts</a></li>
+          <li><a href="/about">About</a></li>
+          <li><a href="/my-list">Meri List</a></li>
+          <li data-web-only><a href="/app">📱 Mobile App</a></li>
+          <li data-source-only><a href="/code">💻 Source Code</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer-title">Popular Series</h4>
+        <ul class="footer-links" id="footer-series"></ul>
+      </div>
+      <div>
+        <h4 class="footer-title">HNS TV on YouTube</h4>
+        <ul class="footer-links">
+          <li><a href="https://www.youtube.com/@HNStvIslamic" target="_blank" rel="noopener"><span data-icon="youtube" class="red"></span> YouTube Channel</a></li>
+          <li><a href="https://www.youtube.com/@HNStvIslamic/videos" target="_blank" rel="noopener"><span data-icon="youtube" class="red"></span> All Videos (YouTube)</a></li>
+          <li><a href="https://www.youtube.com/@HNStvIslamic/shorts" target="_blank" rel="noopener"><span data-icon="youtube" class="red"></span> Shorts (YouTube)</a></li>
+          <li><a href="https://www.youtube.com/@HNStvIslamic/playlists" target="_blank" rel="noopener"><span data-icon="youtube" class="red"></span> Playlists (YouTube)</a></li>
+          <li><a href="https://www.youtube.com/@HNStvIslamic/posts" target="_blank" rel="noopener"><span data-icon="youtube" class="red"></span> Community Posts</a></li>
+        </ul>
+        <p class="footer-small">@HNStvIslamic • Pakistan • Since 19 July 2024</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© <span id="year">2026</span> HNS TV. All rights reserved. • Ilm Roshni Hai ✨</p>
+        <button class="to-top" type="button" data-action="top"><span data-icon="arrow-up"></span> Back to top</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================== MOBILE BOTTOM TABS ============================== -->
+  <nav class="tabbar" aria-label="Mobile menu">
+    <a href="/" data-nav="/"><span data-icon="house"></span>Home</a>
+    <a href="/videos" data-nav="/videos"><span data-icon="film"></span>Videos</a>
+    <a href="/shorts" data-nav="/shorts"><span data-icon="clapperboard"></span>Shorts</a>
+    <a href="/series" data-nav="/series"><span data-icon="layers"></span>Series</a>
+    <a href="/live" data-nav="/live"><span data-icon="radio"></span>Live</a>
+  </nav>
+
+  <!-- 📱 "HNS TV App install karein" banner, shorts player, chhote messages (toast) -->
+  <div class="install-banner" id="install-banner" role="dialog" aria-label="HNS TV App install karein" hidden></div>
+  <div class="shorts-modal" id="shorts-modal" hidden></div>
+  <div class="toast" id="toast" role="status" hidden></div>
+
+  <!-- HNS TV JavaScript application -->
+  
+  <script type="module" src="/static/js/app.js"></script>
+</body>
+</html>
